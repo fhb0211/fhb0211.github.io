@@ -268,11 +268,14 @@ redirect_from:
   <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
     
     <!-- 地球部分 -->
-    <div style="flex: 1; min-width: 250px;">
-      <div style="width: 100%; max-width: 300px;">
-        <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=PpL5bjX4vLnknGkCTyo7Q85z5iQ7GbDT8SUrS4XARX0"></script>
-      </div>
-    </div>
+<div style="flex: 1; min-width: 250px;">
+  <div style="width: 100%; max-width: 300px;">
+
+<script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=PpL5bjX4vLnknGkCTyo7Q85z5iQ7GbDT8SUrS4XARX0"></script>
+
+  </div>
+</div>
+
     
     <!-- 统计信息部分 -->
     <div style="flex: 1; min-width: 250px;">
